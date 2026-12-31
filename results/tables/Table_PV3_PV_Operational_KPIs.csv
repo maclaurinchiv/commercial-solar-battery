@@ -1,0 +1,9 @@
+KPI,Value,Unit
+Realized DC Capacity,156.8,kWp
+Annual AC Energy Production,241248.39,kWh/yr
+Specific Yield,1538.6,kWh/kWp/yr
+Capacity Factor,17.56,%
+Daily Mean Output,660.95,kWh/day
+Peak AC Power Output,119.58,kW
+Peak PV Penetration (vs. Load),119.25,%
+Active Operating Hours,4076.5,hrs/yr

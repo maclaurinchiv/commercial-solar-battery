@@ -1,0 +1,8 @@
+Metric,Value,Unit
+Coefficient of Determination (R2),0.9954,-
+Root Mean Squared Error (RMSE),2.9178,kW
+Mean Absolute Error (MAE),1.5136,kW
+Mean Bias Error (MBE: pvlib - SAM),-1.0663,kW
+Annual PV Yield (NREL SAM),250589.27,kWh/yr
+Annual PV Yield (pvlib),241248.39,kWh/yr
+Annual Yield Difference,-3.73,%

@@ -1,0 +1,9 @@
+Design Metric,Value,Unit,Limit / Basis
+Target DC Array Capacity,155.0,kWp,Design Requirement
+Realized DC Array Capacity,156.8,kWp,Discrete String Quantization
+Modules in Series per String,14.0,modules,Voltage Window Constraint
+Parallel Strings per Inverter,14.0,strings,Idcmax = 145.6 A
+Number of Inverters,2.0,units,Paco = 59.8 kW/unit
+Total PV Modules,392.0,modules,400 Wp Mono-c-Si
+Max Cold String Voc (-10 °C),823.5,V,<= Vdcmax (870 V)
+Min Hot String Vmp (73 °C cell),507.7,V,>= Mppt_low (270 V)

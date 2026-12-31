@@ -1,0 +1,6 @@
+Parameter,Low_NPV_ZAR,High_NPV_ZAR,Low_IRR_Pct,High_IRR_Pct
+PV Module & BOS CAPEX (+15% – -15%),152035.59,968901.33,10.79,12.51
+Sec. 12B Tax Allowance (Off vs. 100% Yr1),560468.46,1905963.02,11.61,15.0
+BESS Pack & PCS CAPEX (+20% – -20%),-165786.14,1286723.06,10.19,13.22
+Discount Rate / WACC (13.0% – 8.5%),-595506.45,1802216.63,11.61,11.61
+Electricity Escalation (6.5% – 12.5%),-852239.7,2510413.03,8.48,14.64

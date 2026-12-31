@@ -1,0 +1,669 @@
+{
+  "schedules": [
+    {
+      "equipment_id": "REF-COMP-CH-01",
+      "weekday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.55
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.55
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.55
+      }
+    },
+    {
+      "equipment_id": "REF-COMP-FZ-01",
+      "weekday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.6
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.6
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.6
+      }
+    },
+    {
+      "equipment_id": "REF-EVF-CH-01",
+      "weekday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.8
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.8
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.8
+      }
+    },
+    {
+      "equipment_id": "REF-EVF-FZ-01",
+      "weekday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.85
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.85
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.85
+      }
+    },
+    {
+      "equipment_id": "REF-CF-01",
+      "weekday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.6
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.6
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.6
+      }
+    },
+    {
+      "equipment_id": "REF-DEF-CH-01",
+      "weekday": {
+        "active_windows": [
+          [
+            4.0,
+            4.5
+          ],
+          [
+            16.0,
+            16.5
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            4.0,
+            4.5
+          ],
+          [
+            16.0,
+            16.5
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            4.0,
+            4.5
+          ],
+          [
+            16.0,
+            16.5
+          ]
+        ],
+        "base_duty_factor": 1.0
+      }
+    },
+    {
+      "equipment_id": "REF-DEF-CH-02",
+      "weekday": {
+        "active_windows": [
+          [
+            4.5,
+            5.0
+          ],
+          [
+            16.5,
+            17.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            4.5,
+            5.0
+          ],
+          [
+            16.5,
+            17.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            4.5,
+            5.0
+          ],
+          [
+            16.5,
+            17.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      }
+    },
+    {
+      "equipment_id": "REF-DEF-FZ-01",
+      "weekday": {
+        "active_windows": [
+          [
+            5.0,
+            5.5
+          ],
+          [
+            17.0,
+            17.5
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            5.0,
+            5.5
+          ],
+          [
+            17.0,
+            17.5
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            5.0,
+            5.5
+          ],
+          [
+            17.0,
+            17.5
+          ]
+        ],
+        "base_duty_factor": 1.0
+      }
+    },
+    {
+      "equipment_id": "REF-DEF-FZ-02",
+      "weekday": {
+        "active_windows": [
+          [
+            5.5,
+            6.0
+          ],
+          [
+            17.5,
+            18.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            5.5,
+            6.0
+          ],
+          [
+            17.5,
+            18.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            5.5,
+            6.0
+          ],
+          [
+            17.5,
+            18.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      }
+    },
+    {
+      "equipment_id": "LGT-WH-01",
+      "weekday": {
+        "active_windows": [
+          [
+            6.0,
+            22.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            6.0,
+            14.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "LGT-RD-01",
+      "weekday": {
+        "active_windows": [
+          [
+            6.0,
+            22.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            6.0,
+            14.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "LGT-OFF-01",
+      "weekday": {
+        "active_windows": [
+          [
+            8.0,
+            17.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            8.0,
+            13.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "LGT-EXT-01",
+      "weekday": {
+        "active_windows": [
+          [
+            18.0,
+            6.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            18.0,
+            6.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            18.0,
+            6.0
+          ]
+        ],
+        "base_duty_factor": 1.0
+      }
+    },
+    {
+      "equipment_id": "OFF-IT-01",
+      "weekday": {
+        "active_windows": [
+          [
+            8.0,
+            17.0
+          ]
+        ],
+        "base_duty_factor": 0.8
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            8.0,
+            13.0
+          ]
+        ],
+        "base_duty_factor": 0.3
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "OFF-NET-01",
+      "weekday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.25
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.25
+      },
+      "sunday": {
+        "active_windows": [
+          [
+            0.0,
+            24.0
+          ]
+        ],
+        "base_duty_factor": 0.25
+      }
+    },
+    {
+      "equipment_id": "OFF-HVAC-01",
+      "weekday": {
+        "active_windows": [
+          [
+            8.0,
+            17.0
+          ]
+        ],
+        "base_duty_factor": 0.65
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            8.0,
+            13.0
+          ]
+        ],
+        "base_duty_factor": 0.4
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "OFF-KIT-01",
+      "weekday": {
+        "active_windows": [
+          [
+            8.0,
+            9.0
+          ],
+          [
+            12.0,
+            14.0
+          ]
+        ],
+        "base_duty_factor": 0.5
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            8.0,
+            9.0
+          ],
+          [
+            12.0,
+            13.0
+          ]
+        ],
+        "base_duty_factor": 0.4
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "OFF-WH-01",
+      "weekday": {
+        "active_windows": [
+          [
+            6.0,
+            9.0
+          ],
+          [
+            15.0,
+            17.0
+          ]
+        ],
+        "base_duty_factor": 0.5
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            6.0,
+            9.0
+          ]
+        ],
+        "base_duty_factor": 0.4
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "OFF-MISC-01",
+      "weekday": {
+        "active_windows": [
+          [
+            8.0,
+            17.0
+          ]
+        ],
+        "base_duty_factor": 0.5
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            8.0,
+            13.0
+          ]
+        ],
+        "base_duty_factor": 0.2
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "HAN-FL-CHG-01",
+      "weekday": {
+        "active_windows": [
+          [
+            10.0,
+            16.0
+          ]
+        ],
+        "base_duty_factor": 0.7
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            10.0,
+            14.0
+          ]
+        ],
+        "base_duty_factor": 0.5
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "HAN-PT-CHG-01",
+      "weekday": {
+        "active_windows": [
+          [
+            10.0,
+            16.0
+          ]
+        ],
+        "base_duty_factor": 0.5
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            10.0,
+            14.0
+          ]
+        ],
+        "base_duty_factor": 0.4
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    },
+    {
+      "equipment_id": "HAN-DOCK-01",
+      "weekday": {
+        "active_windows": [
+          [
+            6.0,
+            22.0
+          ]
+        ],
+        "base_duty_factor": 0.15
+      },
+      "saturday": {
+        "active_windows": [
+          [
+            6.0,
+            14.0
+          ]
+        ],
+        "base_duty_factor": 0.1
+      },
+      "sunday": {
+        "active_windows": [],
+        "base_duty_factor": 0.0
+      }
+    }
+  ]
+}

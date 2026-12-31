@@ -1,0 +1,5 @@
+Rejection_Category,Rejected_Configurations,Share_of_Infeasible_Pct
+Insufficient 2h Cold-Room Backup Autonomy,177,50.9
+Mismatched BESS Energy / PCS Power,88,25.3
+Exceeds 100 kW SSEG Municipal Export Cap,59,17.0
+"PCS C-Rate Outside [0.20C, 1.50C]",24,6.9

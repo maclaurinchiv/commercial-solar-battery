@@ -1,0 +1,7 @@
+Parameter,Unit,RMSE,MAE,MBE,Max_Abs_Error,R2
+1. Battery State of Charge,%,11.6753,4.8262,4.6829,46.59,0.0463
+2. Battery Cell Temperature,°C,3.2694,2.5832,2.4601,8.6497,0.0997
+3. Battery AC Power (+Dis/-Chg),kW,24.2976,11.3942,0.441,78.939,0.1716
+4. Grid Import Power,kW,25.5964,15.6992,-2.5526,90.3461,0.3813
+5. Grid Export Power,kW,8.6901,3.0985,-1.7762,73.966,0.7267
+6. Unmet Critical Load,kWh,0.0,0.0,0.0,0.0002,0.0

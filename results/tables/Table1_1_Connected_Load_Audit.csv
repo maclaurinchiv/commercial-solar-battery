@@ -1,0 +1,10 @@
+Reporting Category,Priority,Equipment_Groups,Total_Units,Connected_Load_kW
+Refrigeration,CRITICAL,5,18,79.3
+Handling,FLEXIBLE,2,4,13.0
+Refrigeration,ESSENTIAL,4,4,12.0
+Lighting,ESSENTIAL,3,70,8.5
+Office,FLEXIBLE,3,4,7.0
+Office,NON_CRITICAL,1,2,5.0
+Handling,ESSENTIAL,1,2,3.0
+Office,ESSENTIAL,2,7,1.4
+Lighting,NON_CRITICAL,1,10,0.4

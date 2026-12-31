@@ -1,0 +1,9 @@
+Cost Component,PV-Only (ZAR),PV + BESS (ZAR),Incremental BESS (ZAR)
+"PV Modules, Mounting & DC BOS",1940400.0,1940400.0,0.0
+PV String Inverter(s),517440.0,517440.0,0.0
+LiFePO4 Battery Packs & Thermal Enclosure,0.0,1870848.0,1870848.0
+Bidirectional Grid-Forming PCS & ATS,0.0,324000.0,324000.0
+"EPC Installation, NRS 097 & Commissioning",294940.8,558322.56,263381.76
+Future Expansion Readiness (+15% Allowance),17500.0,35000.0,17500.0
+Engineering Contingency,137639.04,260550.53,122911.49
+TOTAL INITIAL CAPEX (excl. VAT),2907919.84,5506561.09,2598641.25

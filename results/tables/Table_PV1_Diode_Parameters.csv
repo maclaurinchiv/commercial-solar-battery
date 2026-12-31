@@ -1,0 +1,7 @@
+Parameter,Symbol,Value,Unit
+Light-Generated Current (STC),"I_L,ref",9.6057,A
+Diode Reverse Saturation Current,"I_o,ref",3.047e-11,A
+Series Resistance,R_s,0.343,Ohm
+Shunt Resistance (STC),"R_sh,ref",573.92,Ohm
+Modified Diode Ideality Factor,a_ref,2.0176,V
+Temperature Coefficient Adjustment,Adjust,24.5353,%

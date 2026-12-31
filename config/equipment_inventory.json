@@ -1,0 +1,200 @@
+[
+  {
+    "equipment_id": "REF-COMP-CH-01",
+    "equipment_type": "Chilled Room Compressor",
+    "reporting_category": "Refrigeration",
+    "quantity": 2,
+    "unit_kw": 15.0,
+    "load_priority": "critical",
+    "priority_basis": "Include in initial 2-hour backup assessment"
+  },
+  {
+    "equipment_id": "REF-COMP-FZ-01",
+    "equipment_type": "Frozen Room Compressor",
+    "reporting_category": "Refrigeration",
+    "quantity": 2,
+    "unit_kw": 18.5,
+    "load_priority": "critical",
+    "priority_basis": "Include in initial 2-hour backup assessment"
+  },
+  {
+    "equipment_id": "REF-EVF-CH-01",
+    "equipment_type": "Chilled Room Evaporator Fan",
+    "reporting_category": "Refrigeration",
+    "quantity": 6,
+    "unit_kw": 0.55,
+    "load_priority": "critical",
+    "priority_basis": "Include in initial 2-hour backup assessment"
+  },
+  {
+    "equipment_id": "REF-EVF-FZ-01",
+    "equipment_type": "Frozen Room Evaporator Fan",
+    "reporting_category": "Refrigeration",
+    "quantity": 4,
+    "unit_kw": 0.75,
+    "load_priority": "critical",
+    "priority_basis": "Include in initial 2-hour backup assessment"
+  },
+  {
+    "equipment_id": "REF-CF-01",
+    "equipment_type": "Condenser Fan",
+    "reporting_category": "Refrigeration",
+    "quantity": 4,
+    "unit_kw": 1.5,
+    "load_priority": "critical",
+    "priority_basis": "Include in initial 2-hour backup assessment"
+  },
+  {
+    "equipment_id": "REF-DEF-CH-01",
+    "equipment_type": "Chilled Evaporator Defrost Heater",
+    "reporting_category": "Refrigeration",
+    "quantity": 1,
+    "unit_kw": 3.0,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "REF-DEF-CH-02",
+    "equipment_type": "Chilled Evaporator Defrost Heater",
+    "reporting_category": "Refrigeration",
+    "quantity": 1,
+    "unit_kw": 3.0,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "REF-DEF-FZ-01",
+    "equipment_type": "Frozen Evaporator Defrost Heater",
+    "reporting_category": "Refrigeration",
+    "quantity": 1,
+    "unit_kw": 3.0,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "REF-DEF-FZ-02",
+    "equipment_type": "Frozen Evaporator Defrost Heater",
+    "reporting_category": "Refrigeration",
+    "quantity": 1,
+    "unit_kw": 3.0,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "LGT-WH-01",
+    "equipment_type": "Warehouse High-Bay Lighting",
+    "reporting_category": "Lighting",
+    "quantity": 40,
+    "unit_kw": 0.15,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "LGT-RD-01",
+    "equipment_type": "Receiving and Dispatch Lighting",
+    "reporting_category": "Lighting",
+    "quantity": 20,
+    "unit_kw": 0.1,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "LGT-OFF-01",
+    "equipment_type": "Office Lighting",
+    "reporting_category": "Lighting",
+    "quantity": 10,
+    "unit_kw": 0.04,
+    "load_priority": "non_critical",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "LGT-EXT-01",
+    "equipment_type": "External and Security Lighting",
+    "reporting_category": "Lighting",
+    "quantity": 10,
+    "unit_kw": 0.05,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "OFF-IT-01",
+    "equipment_type": "Computers and Monitors",
+    "reporting_category": "Office",
+    "quantity": 6,
+    "unit_kw": 0.15,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "OFF-NET-01",
+    "equipment_type": "Printers and Networking",
+    "reporting_category": "Office",
+    "quantity": 1,
+    "unit_kw": 0.5,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "OFF-HVAC-01",
+    "equipment_type": "Office Air Conditioning",
+    "reporting_category": "Office",
+    "quantity": 2,
+    "unit_kw": 2.5,
+    "load_priority": "non_critical",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "OFF-KIT-01",
+    "equipment_type": "Kitchenette Appliances",
+    "reporting_category": "Office",
+    "quantity": 1,
+    "unit_kw": 2.0,
+    "load_priority": "flexible",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "OFF-WH-01",
+    "equipment_type": "Water Heaters",
+    "reporting_category": "Office",
+    "quantity": 2,
+    "unit_kw": 2.0,
+    "load_priority": "flexible",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "OFF-MISC-01",
+    "equipment_type": "Miscellaneous Office Loads",
+    "reporting_category": "Office",
+    "quantity": 1,
+    "unit_kw": 1.0,
+    "load_priority": "flexible",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "HAN-FL-CHG-01",
+    "equipment_type": "Forklift Battery Charger",
+    "reporting_category": "Handling",
+    "quantity": 2,
+    "unit_kw": 5.0,
+    "load_priority": "flexible",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "HAN-PT-CHG-01",
+    "equipment_type": "Pallet Truck Charger",
+    "reporting_category": "Handling",
+    "quantity": 2,
+    "unit_kw": 1.5,
+    "load_priority": "flexible",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  },
+  {
+    "equipment_id": "HAN-DOCK-01",
+    "equipment_type": "Dock Leveller Motor",
+    "reporting_category": "Handling",
+    "quantity": 2,
+    "unit_kw": 1.5,
+    "load_priority": "essential",
+    "priority_basis": "Exclude from initial 2-hour critical-load assessment; assess separately"
+  }
+]

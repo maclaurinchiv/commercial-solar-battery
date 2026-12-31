@@ -1,0 +1,10 @@
+Parameter,Symbol,Value,Unit,Source
+Nominal Energy Capacity,E_nom,299.52,kWh,System Sizing Spec
+Nominal DC Voltage,V_nom,614.4,V,192S LFP Architecture
+Bidirectional PCS Rating,"P_PCS,max",60.0,kW,Inverter Datasheet
+AC-DC / DC-AC Efficiency,eta_inv,96.0,%,Inverter Datasheet
+Nominal Pack Resistance,R_nom,0.025,Ohm,Pack ECM (~0.39 mOhm/cell)
+Thermal Capacitance,C_th,1316571.0,J/K,Lumped Thermal Mass
+Thermal Loss Coefficient,UA,33.795,W/K,Enclosure Heat Transfer
+HVAC COP,COP_HVAC,3.0,-,Active Cooling Spec
+SoC Operating Window,SoC_min-max,10.0 - 95.0,%,BMS Safety Limits

@@ -1,0 +1,7 @@
+Season,ToU_Tier,Energy_MWh,Avg_Rate_ZAR_kWh,Energy_Cost_ZAR,Cost_Share_Pct
+High Demand (Jun–Aug),Off-Peak,40.5,1.4843,60119.44,5.6
+High Demand (Jun–Aug),Peak,17.61,7.4264,130790.49,12.2
+High Demand (Jun–Aug),Standard,53.17,2.0786,110516.84,10.3
+Low Demand (Sep–May),Off-Peak,141.42,1.4843,209905.9,19.6
+Low Demand (Sep–May),Peak,61.4,3.2552,199860.95,18.7
+Low Demand (Sep–May),Standard,183.8,1.9596,360173.07,33.6

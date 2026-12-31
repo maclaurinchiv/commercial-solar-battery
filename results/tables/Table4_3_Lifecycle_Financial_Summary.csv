@@ -1,0 +1,11 @@
+,Grid-Only,PV-Only,PV + BESS,Incremental BESS (vs PV-Only)
+Initial CAPEX (ZAR),0.0,2907919.84,5485393.09,2577473.25
+Year 1 O&M & Insurance (ZAR),0.0,46526.72,95498.71,48971.99
+Year 1 Utility Bill (ZAR),1235115.67,690225.41,699636.2,699636.2
+Year 1 Electricity Savings (ZAR),0.0,544890.26,535479.47,-9410.79
+Year 1 Bill Reduction (%),0.0,44.12,43.35,-1.36
+20-Year Lifecycle Cost (ZAR),20533566.5,15183909.66,18967125.57,15258083.94
+Net Present Value - NPV (ZAR),0.0,4544455.8,699280.17,-3732602.78
+Internal Rate of Return - IRR (%),,24.26,11.89,
+Simple Payback Period (Years),,4.93,8.9,
+Discounted Payback Period (Years),,6.78,17.71,

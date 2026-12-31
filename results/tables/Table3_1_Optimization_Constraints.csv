@@ -1,0 +1,9 @@
+Parameter / Constraint,Type,Bounds / Limit,Basis
+PV Array Capacity (P_PV),Decision Variable,0.0 – 200.0 kWp (Max Roof: 225.5 kWp),"1,100 m² usable roof @ 0.205 kWp/m²"
+BESS Energy Capacity (E_BESS),Decision Variable,0.0 – 368.64 kWh (46.08 kWh steps),Modular HV LFP rack increments
+PCS Inverter Rating (P_PCS),Decision Variable,0.0 – 150.0 kW,Bidirectional grid-forming inverter
+PCS C-Rate Envelope,Hard Constraint,0.20C <= P_PCS / E_BESS <= 1.50C,LFP thermal & cycle-life safety
+Cold-Room Backup Autonomy,Hard Constraint,2.0 hours (0.000 kWh unmet),Zero spoilage during grid outages
+Operating SoC Window,Hard Constraint,10.0% emergency floor – 95.0% ceiling,BMS safety & Normal_Min_SoC reserve
+Municipal SSEG Export Limit,Hard Constraint,<= 100.0 kW,NRS 097-2-1 / CoCT NMD export cap
+Future Expansion Readiness,Hard Constraint,P_PCS >= 1.15 x Peak Critical Load,+15% cold-storage demand growth

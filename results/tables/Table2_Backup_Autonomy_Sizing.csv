@@ -1,0 +1,7 @@
+Metric,Value,Unit
+Peak Instantaneous Critical Load,76.33,kW
+PCS Inverter Continuous Rating,60.0,kW
+Max Rolling 2-Hour Critical Energy,152.66,kWh
+Required DC Backup Reserve Energy,167.39,kWh
+Emergency Minimum SoC Floor,10.0,%
+Dynamic Normal Minimum SoC,65.89,%

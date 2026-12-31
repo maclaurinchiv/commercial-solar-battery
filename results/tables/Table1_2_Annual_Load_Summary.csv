@@ -1,0 +1,9 @@
+Metric,Value,Unit
+Total Annual Facility Energy,497.9,MWh/yr
+Coincident Peak Facility Demand,100.28,kW
+Mean Facility Demand,56.84,kW
+System Load Factor,56.68,%
+Annual Critical Load Energy,420.98,MWh/yr
+Peak Critical Load (Backup Sizing),76.33,kW
+Mean Critical Load,48.06,kW
+Critical Share of Total Energy,84.6,%

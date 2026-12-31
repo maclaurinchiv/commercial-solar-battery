@@ -1,0 +1,8 @@
+KPI,Achieved (PV + BESS),Target,Status
+Annual Electricity Cost Reduction (>= 25%),43.4%,>= 25.0%,PASS
+Simple Project Payback (<= 8 Years),8.90 yrs,<= 8.00 yrs,FAIL
+Net Present Value (NPV > 0),"R 699,280",> R 0,PASS
+IRR > Discount Rate (10.5%),11.89%,> 10.5%,PASS
+Incremental BESS Lifecycle Return (NPV > 0),"R -3,732,603",> R 0,FAIL
+Peak Demand Reduction (10-20%),-60.8%,10.0% - 20.0%,REVIEW
+Critical-Load Backup Coverage (100%),0.00 kWh unmet,0.00 kWh unmet,PASS
